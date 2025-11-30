@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+:root {
+    --bg: #161616;
+    --fg: #ffffff;
+    --border-color: rgb(53, 53, 53);
+    --button-bg: rgb(22, 42, 60);
+    --button-border: #2f426b;
+    --perf-color: #2f426b;
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: 'Share Tech Mono', monospace;
+}

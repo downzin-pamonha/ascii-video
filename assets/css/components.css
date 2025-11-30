@@ -1,0 +1,48 @@
+.controls label {
+    font-size: 13px;
+}
+
+input[type='file'] {
+    color: var(--fg);
+}
+
+.range-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+button {
+    background: var(--button-bg);
+    color: var(--fg);
+    border: 1px solid var(--button-border);
+    padding: 6px 10px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+button:hover:not([disabled]) {
+    opacity: 0.9;
+}
+
+button[disabled] {
+    opacity: 0.4;
+    cursor: default;
+}
+
+button.small {
+    font-size: 12px;
+    padding: 4px 8px;
+}
+
+.hint {
+    font-size: 12px;
+    opacity: 0.8;
+    margin: 6px;
+}
+
+.perf-info {
+    font-size: 11px;
+    color: var(--perf-color);
+    margin-left: 10px;
+}
