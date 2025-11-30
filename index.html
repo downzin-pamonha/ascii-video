@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>ASCII Video</title>
+        <link rel="icon" type="image/png" href="assets/images/logo-v1.png" />
+        <link rel="stylesheet" href="assets/css/reset.css" />
+        <link rel="stylesheet" href="assets/css/main.css" />
+        <link rel="stylesheet" href="assets/css/layout.css" />
+        <link rel="stylesheet" href="assets/css/components.css" />
+    </head>
+    <body>
+        <main class="wrap">
+            <header class="header">
+                <h1 class="title">
+                    <span style="color: #f29f05">A<span style="color: #f22f1d">SCII</span></span>
+                    <span style="color: #05dbf2">Video</span>
+                </h1>
+            </header>
+
+            <section class="controls">
+                <input id="videoFile" type="file" accept="video/*" />
+
+                <div class="range-row">
+                    <label for="widthInput">Largura</label>
+                    <input
+                        id="widthInput"
+                        type="range"
+                        min="20"
+                        max="300"
+                        value="120"
+                        class="bar"
+                    />
+                    <span id="widthValue">120</span>
+                </div>
+
+                <div class="range-row">
+                    <label>Brilho</label>
+                    <input id="brightness" type="range" min="0" max="2" step="0.01" value="1" />
+                </div>
+
+                <div class="range-row">
+                    <label>Contraste</label>
+                    <input id="contrast" type="range" min="0" max="3" step="0.01" value="1" />
+                </div>
+
+                <div class="range-row">
+                    <label>Saturação</label>
+                    <input id="saturation" type="range" min="0" max="3" step="0.01" value="1" />
+                </div>
+
+                <div class="toggles">
+                    <label>
+                        <input id="bgColorMode" type="checkbox" />
+                        Fundo colorido
+                    </label>
+                    <label>
+                        <input id="crtMode" type="checkbox" />
+                        CRT (leve)
+                    </label>
+                </div>
+
+                <div class="right-col">
+                    <button id="startBtn">Iniciar</button>
+                    <button id="pauseBtn" class="small" disabled>Pause</button>
+
+                    <button id="startRecord" class="small" disabled>Gravar Vídeo</button>
+                    <button id="stopRecord" class="small" disabled>Parar & Download</button>
+
+                    <span class="perf-info" id="perfInfo">Pronto</span>
+                </div>
+            </section>
+
+            <div class="hint">
+                <strong>Dica Performance:</strong>
+                Use até 150 de largura para 60 FPS. Workers:
+                <span id="workerCount">4</span>
+                | FPS:
+                <span id="fpsCounter">0</span>
+            </div>
+
+            <div id="asciiContainer">
+                <canvas id="asciiCanvas" width="800" height="520"></canvas>
+            </div>
+
+            <video id="video" style="display: none"></video>
+            <canvas id="offscreen" style="display: none"></canvas>
+        </main>
+
+        <script type="module" src="assets/js/main.js"></script>
+    </body>
+</html>
